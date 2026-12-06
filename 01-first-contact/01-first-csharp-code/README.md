@@ -2,7 +2,7 @@
 
 🔗 Module: [Write your first C# code](https://learn.microsoft.com/pt-br/training/modules/csharp-write-first/)
 
-📅 Status: 🚧 In progress
+📅 Status: ✅ Done
 
 ## 📄 Context
 This folder is dedicated to learning **basic syntax** with simple examples in C#.
