@@ -10,6 +10,6 @@ This folder is dedicated to learning **basic syntax and core process** to write 
 | # | Module | Status |
 |---|---|---|
 | 01 | [Write your first C# code](./01-first-csharp-code/) | ✅ Done |
-| 02 | [Store and retrieve data with variables]() | 🚧 In progress |
+| 02 | [Store and retrieve data with variables](./02-store-and-retrieve-data/) | 🚧 In progress |
 | 03 | [Perform basic operations on numbers]() | ⏳ Not started |
 | 04 | [Add decision logic to your code]() | ⏳ Not started |
