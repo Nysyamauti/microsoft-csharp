@@ -73,5 +73,5 @@ Console.Write($"Hello, {userName}!");
 | [UserInteraction](./UserInteraction/) | Challenge: user interaction greeting |
 
 ## 💡 Key takeaways
-- ⚠️ **What was hard:** where I struggled
-- 🔧 **How I solved it:** what unblocked me
+- ⚠️ **What was hard:** remembering the exact C# syntax, such as the `;` at the end of statements and the capitalization of method names (`Console.WriteLine`, not `console.writeline`)
+- 🔧 **How I solved it:** practicing with simple examples and reading the compiler error messages
