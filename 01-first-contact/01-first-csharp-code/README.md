@@ -70,6 +70,7 @@ Console.Write($"Hello, {userName}!");
 | Project | Description |
 |---|---|
 | [WelcomeMessage](./WelcomeMessage/) | Exercise: personalized greeting |
+| [UserInteraction](./UserInteraction/) | Challenge: user interaction greeting |
 
 ## 💡 Key takeaways
 - ⚠️ **What was hard:** where I struggled
