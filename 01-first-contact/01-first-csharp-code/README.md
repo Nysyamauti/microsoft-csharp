@@ -18,7 +18,7 @@ This folder is dedicated to learning **basic syntax** with simple examples in C#
 - [x] Unit 2 - Display console output: `Console.Write()` keeps the cursor on the same line, `Console.WriteLine()` moves to the next
 - [x] Unit 3 - Accept user input: `Console.ReadLine()` reads input and always returns a string
 - [x] Unit 4 - Manipulate strings: combine text and variables using concatenation (`+`) and interpolation (`$"..."`)
-- [] Unit 5 - Exercise: create a personalized greeting
+- [x] Unit 5 - Exercise: create a personalized greeting
 - [] Unit 6 - Challenge: create a program with user interaction
 - [] Unit 7 - Knowledge check
 - [] Unit 8 - Summary
