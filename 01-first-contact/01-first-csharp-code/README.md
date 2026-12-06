@@ -15,13 +15,13 @@ This folder is dedicated to learning **basic syntax** with simple examples in C#
 
 ## 📌 Lessons
 - [x] Unit 1 - Introduction
-- [x] Unit 2 - Show output on console
-- [] Unit 3 - Accept user input
-- [] Unit 4 - Manage string
-- [] Unit 5 - Exercise - Create personalized saudation
-- [] Unit 6 - Challange - Create a user interaction program
-- [] Unit 7 - Module avaliation
-- [] Unit 8 - Resume
+- [x] Unit 2 - Display console output: `Console.Write()` keeps the cursor on the same line, `Console.WriteLine()` moves to the next
+- [x] Unit 3 - Accept user input: `Console.ReadLine()` reads input and always returns a string
+- [x] Unit 4 - Manipulate strings: combine text and variables using concatenation (`+`) and interpolation (`$"..."`)
+- [] Unit 5 - Exercise: create a personalized greeting
+- [] Unit 6 - Challenge: create a program with user interaction
+- [] Unit 7 - Knowledge check
+- [] Unit 8 - Summary
 
 ## 🧠 Key concepts
 ### Concept name
@@ -30,6 +30,7 @@ Explanation in my own words + short example.
 ## 💻 Practice projects
 | Project | Description |
 |---|---|
+| [WelcomeMessage](./WelcomeMessage/) | Exercise: personalized greeting |
 
 ## 💡 Key takeaways
 - ⚠️ **What was hard:** where I struggled
