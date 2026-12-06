@@ -24,8 +24,47 @@ This folder is dedicated to learning **basic syntax** with simple examples in C#
 - [] Unit 8 - Summary
 
 ## 🧠 Key concepts
-### Concept name
-Explanation in my own words + short example.
+### `Console.Write()`
+Displays text and keeps the cursor on the same line.
+
+```csharp
+Console.Write("Hello");
+Console.Write("world");
+// Output: Hello world
+```
+
+### `Console.WriteLine()`
+Displays text and moves the cursor to the next line.
+
+```csharp
+Console.WriteLine("Hello");
+Console.WriteLine("world");
+// Output:
+// Hello
+// world
+```
+
+### `Console.ReadLine()`
+Reads the user's input and always returns a string, even if the user types a number.
+
+```csharp
+Console.Write("What is your name? ");
+string userName = Console.ReadLine();
+```
+
+### String concatenation
+Combines text and variables using the `+` operator.
+
+```csharp
+Console.Write("Hello" + userName + "!");
+```
+
+### String interpolation
+Combines text and variables using `$"..."`, with variables inside `{}`.
+
+```csharp
+Console.Write($"Hello, {userName}!");
+```
 
 ## 💻 Practice projects
 | Project | Description |
