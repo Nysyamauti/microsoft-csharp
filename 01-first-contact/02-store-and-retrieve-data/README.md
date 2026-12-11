@@ -1,10 +1,8 @@
-# 📝 01 - Write your first C# code
+# 📝 02 - Store and retrieve data with variables
 
-🔗 Module: [Store and retrieve data with variables]()
+> Status: 🚧 In progress
 
-📅 Status: 🚧 In progress
-
-## 📄 Context
+## ✏️ About
 
 ## 🎯 Learning objectives
 
@@ -13,7 +11,12 @@
 ## 🧠 Key concepts
 
 ## 💻 Practice projects
-| Project | Description |
-|---|---|s
+| Project | Description | Status |
+|---------|-------------|--------|
+
+**Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
 ## 💡 Key takeaways
+
+## Resources
+- 🔗 Module: [Store and retrieve data with variables](https://learn.microsoft.com/pt-br/training/modules/csharp-literals-variables/)
