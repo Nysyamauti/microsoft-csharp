@@ -9,8 +9,8 @@ This folder is dedicated to learning **basic syntax and core process** needed to
 | # | Module | Description | Folder | Status |
 |---|--------|-------------|--------|--------|
 | 01 | **Write your first C# code** | Console output, user input and string manipulation | [01-first-csharp-code](./01-first-csharp-code/README.md) | ✅ Done |
-| 02 | **Store and retrieve data with variables** | Declare, assign and use variables | [02-store-and-retrieve-data](./02-store-and-retrieve-data/README.md) | 🚧 In progress |
-| 03 | **Perform basic operations on numbers** | Arithmetic and numeric operations | [03-basic-operations-on-numbers](./03-basic-operations-on-numbers/) | ⏳ Not started |
+| 02 | **Store and retrieve data with variables** | Declare, assign and use variables | [02-store-and-retrieve-data](./02-store-and-retrieve-data/README.md) | ✅ Done |
+| 03 | **Perform basic operations on numbers** | Arithmetic and numeric operations | [03-basic-operations-on-numbers](./03-basic-operations-on-numbers/) | 🚧 In progress |
 | 04 | **Add decision logic to your code** | Conditions, booleans and branching | [04-add-decision-logic](./04-add-decision-logic/) | ⏳ Not started |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
