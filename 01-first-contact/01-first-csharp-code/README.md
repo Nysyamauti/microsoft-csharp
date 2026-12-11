@@ -1,10 +1,8 @@
-# 📝 01 - Write your first C# code
+# 01 - Write your first C# code
 
-🔗 Module: [Write your first C# code](https://learn.microsoft.com/pt-br/training/modules/csharp-write-first/)
+> Status: ✅ Done
 
-📅 Status: ✅ Done
-
-## 📄 Context
+## ✏️ About
 This folder is dedicated to learning **basic syntax** with simple examples in C#.
 
 ## 🎯 Learning objectives
@@ -67,11 +65,16 @@ Console.Write($"Hello, {userName}!");
 ```
 
 ## 💻 Practice projects
-| Project | Description |
-|---|---|
-| [WelcomeMessage](./WelcomeMessage/) | Exercise: personalized greeting |
-| [UserInteraction](./UserInteraction/) | Challenge: user interaction greeting |
+| Project | Description | Status |
+|---------|-------------|--------|
+| [WelcomeMessage](./WelcomeMessage/) | Exercise: personalized greeting | ✅ Done |
+| [UserInteraction](./UserInteraction/) | Challenge: user interaction greeting | ✅ Done |
+
+**Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
 ## 💡 Key takeaways
 - ⚠️ **What was hard:** remembering the exact C# syntax, such as the `;` at the end of statements and the capitalization of method names (`Console.WriteLine`, not `console.writeline`)
 - 🔧 **How I solved it:** practicing with simple examples and reading the compiler error messages
+
+## 📎 Resources
+🔗 Module: [Write your first C# code](https://learn.microsoft.com/pt-br/training/modules/csharp-write-first/)
