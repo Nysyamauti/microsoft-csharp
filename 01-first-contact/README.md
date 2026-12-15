@@ -1,7 +1,5 @@
 # 01 - Write your first code using C#
 
-> Status: 🚧 In progress
-
 ## ✏️ About
 This folder is dedicated to learning **basic syntax and core process** needed to write simple applications in C#.
 
