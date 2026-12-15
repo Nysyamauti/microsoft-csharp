@@ -16,7 +16,7 @@ Theoretical notes and hands-on practice projects, organized by learning path and
 ## 🗺️ Learning paths
 | # | Learning path | Description | Folder | Status |
 |---|---------------|-------------|--------|--------|
-| 01 | **Write your first code using C#** | Covers C# fundamentals: first code, variables, basic operations and decision logic. | [01-first-contact](./01-first-contact) | 🚧 In progress |
+| 01 | **Write your first code using C#** | Covers C# fundamentals: first code, variables, basic operations and decision logic. | [01-first-contact](./01-first-contact) | ✅ Done |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
