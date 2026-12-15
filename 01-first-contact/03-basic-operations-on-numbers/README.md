@@ -1,6 +1,6 @@
-# 📝 03 - Perform basic operations on numbers
+[⬅️ Back to Write your first code](../README.md)
 
-> Status: ✅ Done
+# 📝 03 - Perform basic operations on numbers
 
 ## ✏️ About
 Covers operators and techniques used to perform basic math operations on numeric data.

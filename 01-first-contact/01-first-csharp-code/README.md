@@ -1,6 +1,6 @@
-# 01 - Write your first C# code
+[⬅️ Back to Write your first code](../README.md)
 
-> Status: ✅ Done
+# 01 - Write your first C# code
 
 ## ✏️ About
 This folder is dedicated to learning **basic syntax** with simple examples in C#.

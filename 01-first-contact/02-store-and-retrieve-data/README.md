@@ -1,6 +1,6 @@
-# 📝 02 - Store and retrieve data with variables
+[⬅️ Back to Write your first code](../README.md)
 
-> Status: ✅ Done
+# 📝 02 - Store and retrieve data with variables
 
 ## ✏️ About
 Covers literal values, variables and the main data types in C#.
