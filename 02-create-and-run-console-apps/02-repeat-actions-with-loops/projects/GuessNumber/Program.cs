@@ -11,25 +11,34 @@
  // Ask the player to guess
  while (guessCount < maxGuesses)
  {
-     guessCount++;
-     Console.Write($"\nGuess #{guessCount}: ");
-     int guess = Convert.ToInt32(Console.ReadLine());
+    guessCount++;
+    Console.Write($"\nGuess #{guessCount}: ");
+    string guess = Console.ReadLine() ?? string.Empty;
 
-     // Check the guess and give feedback
-     if (guess == secretNumber)
-     {
-         Console.WriteLine($"Correct! You got it in {guessCount} guesses.");
-         hasWon = true;
-         break;
-     }
-     else if (guess < secretNumber)
-     {
-         Console.WriteLine("Too low.");
-     }
-     else
-     {
-         Console.WriteLine("Too high.");
-     }
+    // Add variable conditional - verify if guess is an int or string
+    if (int.TryParse(guess, out int guessing))
+    {
+        // Check the guess and give feedback
+        if (guessing == secretNumber)
+        {
+            Console.WriteLine($"Correct! You got it in {guessCount} guesses.");
+            hasWon = true;
+            break;
+        }
+        else if (guessing < secretNumber)
+        {
+            Console.WriteLine("Too low.");
+        }
+        else
+        {
+            Console.WriteLine("Too high.");
+        }
+    }
+    else
+    {
+        Console.WriteLine("This is not a number!");
+        continue;
+    }
  }
 
  // Announce the result
